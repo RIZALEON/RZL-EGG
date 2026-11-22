@@ -38,6 +38,24 @@
    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
    "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
    "version": "2.1.9-hawk.20261024"
+  },
+  {
+   "ed25519": "",
+   "hosts": [
+    "rbowzr"
+   ],
+   "id": "rmagnet-rbowzr",
+   "kind": "egg",
+   "minHostVersion": "2.1.9",
+   "name": "rmagnet-rbowzr-2.1.9-m1.rzl",
+   "platforms": [
+    "macos"
+   ],
+   "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
+   "size": 3711,
+   "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+   "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
+   "version": "2.1.9-m1"
   }
  ],
  "mirrors": [
@@ -45,5 +63,5 @@
   "https://rizaleon.github.io/RZL-EGG/rbowzr-test/macos/appcast.json",
   "http://rizals-macbook-neo.local:8341/rbowzr-test/macos/appcast.json"
  ],
- "updated": "2026-10-24T13:05:00-06:00"
+ "updated": "2026-11-21T18:21:06-07:00"
 }

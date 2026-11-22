@@ -560,6 +560,24 @@
     "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
+   },
+   {
+    "ed25519": "",
+    "hosts": [
+     "rbowzr"
+    ],
+    "id": "rmagnet-rbowzr",
+    "kind": "egg",
+    "minHostVersion": "2.1.9",
+    "name": "rmagnet-rbowzr-2.1.9-m1.rzl",
+    "platforms": [
+     "macos"
+    ],
+    "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
+    "size": 3711,
+    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
+    "version": "2.1.9-m1"
    }
   ],
   "mirrors": [
@@ -567,13 +585,7 @@
    "https://rizaleon.github.io/RZL-EGG/rbowzr-test/macos/appcast.json",
    "http://rizals-macbook-neo.local:8341/rbowzr-test/macos/appcast.json"
   ],
-  "updated": "2026-10-24T13:05:00-06:00",
-  "published": {
-   "20261024": {
-    "github": "RIZALEON/RZL-EGG@ec0d44a",
-    "eggsPath": "eggs/20261024/"
-   }
-  }
+  "updated": "2026-11-21T18:21:06-07:00"
  },
  "rbowzr/android": {
   "product": "ЯBOWZR",
@@ -617,6 +629,27 @@
   "previousUpdateMethod": "update badge + relay; old combined appcast",
   "items": [
    {
+    "hosts": [
+     "rbowzr"
+    ],
+    "id": "shot-sense-rbowzr-ios",
+    "kind": "egg",
+    "minHostVersion": "2.1.9",
+    "name": "shot-sense-rbowzr-ios-2.1.9-s2.rzl",
+    "platforms": [
+     "ios",
+     "ipados"
+    ],
+    "sha256": "b39d9b9b5749a9c1bcd72d963d53277a37f8babccfb368e355574a2fc221db64",
+    "size": 4264,
+    "title": "shot-sense rbowzr-ios 2.1.9-s2 · SHOT/SSHOT/SEE relay via BOTBRIDGE :4873/shot-sense · signed e5833fdfbbfe (ЯCASKET Face ID) pending Face ID",
+    "url": "eggs/shot-sense-rbowzr-ios-2.1.9-s2.rzl",
+    "version": "2.1.9-s2",
+    "ed25519": "UbWXlKvR/ecO4ShHj759/Z73VT6VLas1323M9n8zGMKmDgTNhVj3CZWizjp5OJfYVkmFHgf9BsGhjva2GQ/+Dg==",
+    "keyId": "e5833fdfbbfe",
+    "signed": true
+   },
+   {
     "ed25519": "",
     "hosts": [
      "ybot",
@@ -642,6 +675,25 @@
     "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
+   },
+   {
+    "ed25519": "",
+    "hosts": [
+     "rbowzr"
+    ],
+    "id": "rmagnet-rbowzr",
+    "kind": "egg",
+    "minHostVersion": "2.1.9",
+    "name": "rmagnet-rbowzr-2.1.9-m1.rzl",
+    "platforms": [
+     "ios",
+     "ipados"
+    ],
+    "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
+    "size": 3711,
+    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
+    "version": "2.1.9-m1"
    }
   ],
   "mirrors": [
@@ -649,13 +701,8 @@
    "https://rizaleon.github.io/RZL-EGG/rbowzr/ios/appcast.json",
    "http://rizals-macbook-neo.local:8341/rbowzr/ios/appcast.json"
   ],
-  "updated": "2026-10-24T13:05:00-06:00",
-  "published": {
-   "20261024": {
-    "github": "RIZALEON/RZL-EGG@ec0d44a",
-    "eggsPath": "eggs/20261024/"
-   }
-  }
+  "updated": "2026-11-21T18:21:06-07:00",
+  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (ЯCASKET Face ID 2026-10-24)"
  },
  "rbowzr/macos": {
   "product": "ЯBOWZR",
@@ -697,6 +744,24 @@
     "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
+   },
+   {
+    "ed25519": "",
+    "hosts": [
+     "rbowzr"
+    ],
+    "id": "rmagnet-rbowzr",
+    "kind": "egg",
+    "minHostVersion": "2.1.9",
+    "name": "rmagnet-rbowzr-2.1.9-m1.rzl",
+    "platforms": [
+     "macos"
+    ],
+    "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
+    "size": 3711,
+    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
+    "version": "2.1.9-m1"
    }
   ],
   "mirrors": [
@@ -704,13 +769,7 @@
    "https://rizaleon.github.io/RZL-EGG/rbowzr/macos/appcast.json",
    "http://rizals-macbook-neo.local:8341/rbowzr/macos/appcast.json"
   ],
-  "updated": "2026-10-24T13:05:00-06:00",
-  "published": {
-   "20261024": {
-    "github": "RIZALEON/RZL-EGG@ec0d44a",
-    "eggsPath": "eggs/20261024/"
-   }
-  }
+  "updated": "2026-11-21T18:21:06-07:00"
  },
  "rscribe/macos": {
   "product": "ЯSCRIBE",

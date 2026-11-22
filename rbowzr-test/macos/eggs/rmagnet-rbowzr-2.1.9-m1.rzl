@@ -1,0 +1,18 @@
+{
+ "schema": "rzl.egg.v1",
+ "id": "rmagnet-rbowzr",
+ "name": "rmagnet-rbowzr-2.1.9-m1.rzl",
+ "version": "2.1.9-m1",
+ "kind": "component",
+ "platform": "web",
+ "app": "ЯBOWZR",
+ "stamp": "ЯID-0014-KREH · ThundR · 2026-11-21 MT",
+ "signed": false,
+ "note": "Magnet-style web3 loader for the ЯBOWZR web layer. parse() takes a magnet:?xt=urn:ipfs: link, an ipfs:// URI, a bare CID, or a .unstoppable domain and returns the pair together: the IPFS hash (the content's static name) and the magnet form (the find-and-pull handle RTOR peers use to locate and pull the content), plus public gateway URLs. Additive: removes nothing, signs nothing.",
+ "commands": [
+  "MAGNET"
+ ],
+ "files": {
+  "rmagnet.js": "// rmagnet 2.1.9-m1 · ЯBOWZR/RBWZR web-layer MAGNET loader · ЯID-0014-KREH · ThundR\n// Magnet-style web3 loading: the address is a content hash RTOR peers can\n// find and pull — not a static CID. parse() returns the pair together: the\n// IPFS hash (the content's name) and the magnet form (the find-and-pull\n// handle), plus the gateway URLs a seat can pull through. The same pair\n// works for the site itself and for anything else that wants the content.\n// Additive component: removes nothing, signs nothing.\n(function (g) {\n  var CID0 = /^Qm[1-9A-HJ-NP-Za-km-z]{44}$/;\n  var CID1 = /^b[a-z2-7]{30,}$/;\n  function isCID(s) { return CID0.test(s || \"\") || CID1.test(s || \"\"); }\n  function magnetFor(cid, dn) {\n    var m = \"magnet:?xt=urn:ipfs:\" + cid;\n    if (dn) m += \"&dn=\" + encodeURIComponent(dn);\n    return m;\n  }\n  function gateways(cid, path) {\n    return [\n      \"https://ipfs.io/ipfs/\" + cid + (path || \"\"),\n      \"https://dweb.link/ipfs/\" + cid + (path || \"\")\n    ];\n  }\n  function ipnsGateways(domain) {\n    return [\n      \"https://dweb.link/ipns/\" + domain,\n      \"https://ipfs.io/ipns/\" + domain\n    ];\n  }\n  // Accepts: MAGNET <x> · magnet:?xt=urn:ipfs:<cid>[&dn=..] · ipfs://<cid>[/path]\n  //          bare <cid>[/path] · bare <name>.unstoppable domain\n  // Returns {type:\"ipfs\", cid, path, dn, magnet, urls} |\n  //         {type:\"ipns\", domain, urls} | null\n  function parse(input) {\n    var s = String(input || \"\").trim();\n    var m = /^magnet\\s+/i.exec(s);\n    if (m) s = s.slice(m[0].length).trim();\n    if (/^magnet:\\?/i.test(s)) {\n      var xt = /[?&]xt=urn:ipfs:([A-Za-z0-9]+)/.exec(s);\n      if (!xt || !isCID(xt[1])) return null;\n      var dn = /[?&]dn=([^&]+)/.exec(s);\n      return { type: \"ipfs\", cid: xt[1], path: \"\", dn: dn ? decodeURIComponent(dn[1]) : \"\",\n               magnet: magnetFor(xt[1], dn ? decodeURIComponent(dn[1]) : \"\"), urls: gateways(xt[1], \"\") };\n    }\n    var ip = /^ipfs:\\/\\/([^\\/\\s]+)(\\/\\S*)?$/i.exec(s);\n    if (ip) {\n      if (!isCID(ip[1])) return null;\n      var p = ip[2] || \"\";\n      return { type: \"ipfs\", cid: ip[1], path: p, dn: \"\", magnet: magnetFor(ip[1]), urls: gateways(ip[1], p) };\n    }\n    if (/^[a-z0-9-]+\\.unstoppable$/i.test(s)) {\n      return { type: \"ipns\", domain: s.toLowerCase(), urls: ipnsGateways(s.toLowerCase()) };\n    }\n    var bare = /^([A-Za-z0-9]+)(\\/\\S*)?$/.exec(s);\n    if (bare && isCID(bare[1])) {\n      var bp = bare[2] || \"\";\n      return { type: \"ipfs\", cid: bare[1], path: bp, dn: \"\", magnet: magnetFor(bare[1]), urls: gateways(bare[1], bp) };\n    }\n    return null;\n  }\n  g.RMAGNET = {\n    isCID: isCID,\n    magnetFor: magnetFor,\n    gateways: gateways,\n    ipnsGateways: ipnsGateways,\n    parse: parse,\n    match: function (t) { return parse(t) !== null; },\n    route: function (t) { return parse(t); }\n  };\n})(typeof window !== \"undefined\" ? window : globalThis);\n"
+ }
+}
