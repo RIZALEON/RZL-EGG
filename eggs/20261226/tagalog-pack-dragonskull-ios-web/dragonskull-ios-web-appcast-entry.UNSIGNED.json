@@ -1,0 +1,20 @@
+{
+  "id": "info.rizal.dragonskull",
+  "kind": "web",
+  "name": "dragonskull-web-1.0.6.5.zip",
+  "platforms": [
+    "ios"
+  ],
+  "sha256": "36fed556e1a9c892e86ed6fbfb705611c332b76525abd137d52052e1e78dff0b",
+  "size": 94624,
+  "title": "DRAGON SKULL iOS web 1.0.6.5 · Tagalog Language & Offline Translate Pack v1.0.0 + 1.0.6.4 overlay · UNSIGNED",
+  "url": "https://raw.githubusercontent.com/RIZALEON/RZL-EGG/main/dragon-skull/ios-web/dragonskull-web-1.0.6.5.zip",
+  "version": "1.0.6.5",
+  "ed25519": "",
+  "keyId": "e5833fdfbbfe",
+  "signed": false,
+  "notes": "RDRAGON iOS web overlay 1.0.6.5 = 1.0.6.4 + 100% offline Tagalog Language & Translate Pack v1.0.0 (skills/tagalog-pack/). Web files only, no native code. SelfUpdate.swift skips signature check per 2026-11-16 Decider GO.",
+  "hosts": [
+    "dragonskull"
+  ]
+}
