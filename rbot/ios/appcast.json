@@ -79,6 +79,26 @@
    "ed25519": "UMaCmnLuyGJQee2CtbkqUhrNqGHpgMT31AG2OSZBOwbXGiXcxPCd2ISz5Gnz6ZnrtxuB5cHhxPEdCnTfpsxKAg==",
    "keyId": "e5833fdfbbfe",
    "signed": true
+  },
+  {
+   "ed25519": "",
+   "hosts": [
+    "ybot"
+   ],
+   "id": "tagalog-pack-rbot",
+   "kind": "egg",
+   "minHostVersion": "2.1.9",
+   "name": "tagalog-pack-rbot-1.0.0.rzl",
+   "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+   ],
+   "sha256": "150a215767789880ffaa55709bcd3e5fd5d25899b0251cf986d175c60090b8e4",
+   "size": 41012,
+   "title": "Tagalog Language & Offline Translate Pack 1.0.0 (ЯBOT) · 100% offline EN<->TL + UI i18n · UNSIGNED",
+   "url": "eggs/tagalog-pack-rbot-1.0.0.rzl",
+   "version": "1.0.0"
   }
  ],
  "mirrors": [
@@ -86,6 +106,6 @@
   "https://rizaleon.github.io/RZL-EGG/rbot/ios/appcast.json",
   "http://rizals-macbook-neo.local:8341/rbot/ios/appcast.json"
  ],
- "updated": "2026-10-24T14:35:48-06:00",
+ "updated": "2026-12-26T17:30:00Z",
  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (ЯCASKET Face ID 2026-10-24)"
 }

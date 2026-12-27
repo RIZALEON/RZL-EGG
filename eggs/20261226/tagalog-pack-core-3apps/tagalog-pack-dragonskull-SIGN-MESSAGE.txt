@@ -1,0 +1,7 @@
+rlab-update-v1
+egg
+tagalog-pack-dragonskull
+1.0.0
+tagalog-pack-dragonskull-1.0.0.rzl
+41058
+af0a51b129e53842d8c73b962b132f115c473dd5e6a4cf8a41cd4c1f1c0f25ae

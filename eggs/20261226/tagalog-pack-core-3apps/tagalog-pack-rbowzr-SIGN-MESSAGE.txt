@@ -1,0 +1,7 @@
+rlab-update-v1
+egg
+tagalog-pack-rbowzr
+1.0.0
+tagalog-pack-rbowzr-1.0.0.rzl
+41025
+47d1ba78369ab183fc71e8e5151f706579a66bdf788ff6ce4b2d0d67de1002b8
