@@ -1,0 +1,31 @@
+{
+  "schema": "rlab-appcast.v1",
+  "keyId": "7c843e232d28",
+  "signed": false,
+  "targetAppcasts": [
+    "renjin/ios/appcast.json",
+    "renjin/macos/appcast.json"
+  ],
+  "eggs": [
+    {
+      "ed25519": "",
+      "hosts": [
+        "renjin"
+      ],
+      "id": "tagalog-pack-renjin",
+      "kind": "egg",
+      "minHostVersion": "0.2.6",
+      "name": "tagalog-pack-renjin-1.0.0.rzl",
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "sha256": "ff755e32ead9085ba369e9cd5c6fc84b8044332f634f635663a36c15d39d565f",
+      "size": 41021,
+      "title": "Tagalog Language & Offline Translate Pack 1.0.0 (RENJIN) · 100% offline EN<->TL + UI i18n · UNSIGNED",
+      "url": "packs/tagalog-1.0.0/tagalog-pack-renjin-1.0.0.rzl",
+      "version": "1.0.0"
+    }
+  ]
+}

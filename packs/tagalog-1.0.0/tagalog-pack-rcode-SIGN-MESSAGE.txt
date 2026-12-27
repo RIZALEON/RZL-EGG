@@ -1,0 +1,7 @@
+rlab-update-v1
+egg
+tagalog-pack-rcode
+1.0.0
+tagalog-pack-rcode-1.0.0.rzl
+41006
+162b68fa0e015e95502716c120f2b256f3d75d1868c01b7773872e49766ce76e
