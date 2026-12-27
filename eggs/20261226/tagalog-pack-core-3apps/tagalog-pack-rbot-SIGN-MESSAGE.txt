@@ -1,0 +1,7 @@
+rlab-update-v1
+egg
+tagalog-pack-rbot
+1.0.0
+tagalog-pack-rbot-1.0.0.rzl
+41012
+150a215767789880ffaa55709bcd3e5fd5d25899b0251cf986d175c60090b8e4

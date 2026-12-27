@@ -30,6 +30,28 @@
    "signed": true,
    "ed25519": "mckZjrBXUI3F/eE1QSKjitvh6RCtBJN6+HRQ9HOOpYs6eS9l3uyvSeoD3xxElrtOt4IdtqNajOZJVcZ7nlf6DA==",
    "keyId": "e5833fdfbbfe"
+  },
+  {
+   "ed25519": "",
+   "hosts": [
+    "dragonskull"
+   ],
+   "id": "tagalog-pack-dragonskull",
+   "kind": "egg",
+   "minHostVersion": "1.0.4",
+   "name": "tagalog-pack-dragonskull-1.0.0.rzl",
+   "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "macos",
+    "linux"
+   ],
+   "sha256": "af0a51b129e53842d8c73b962b132f115c473dd5e6a4cf8a41cd4c1f1c0f25ae",
+   "size": 41058,
+   "title": "Tagalog Language & Offline Translate Pack 1.0.0 (DRAGON SKULL / RDRAGON) · 100% offline EN<->TL + UI i18n · UNSIGNED",
+   "url": "eggs/tagalog-pack-dragonskull-1.0.0.rzl",
+   "version": "1.0.0"
   }
  ],
  "mirrors": [
@@ -37,5 +59,5 @@
   "https://rizaleon.github.io/RZL-EGG/dragon-skull/android/appcast.json",
   "http://rizals-macbook-neo.local:8341/dragon-skull/android/appcast.json"
  ],
- "updated": "2026-10-25T16:16:00Z"
+ "updated": "2026-12-26T17:30:00Z"
 }

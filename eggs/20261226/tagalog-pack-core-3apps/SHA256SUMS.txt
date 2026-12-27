@@ -1,0 +1,3 @@
+af0a51b129e53842d8c73b962b132f115c473dd5e6a4cf8a41cd4c1f1c0f25ae  tagalog-pack-dragonskull-1.0.0.rzl
+150a215767789880ffaa55709bcd3e5fd5d25899b0251cf986d175c60090b8e4  tagalog-pack-rbot-1.0.0.rzl
+47d1ba78369ab183fc71e8e5151f706579a66bdf788ff6ce4b2d0d67de1002b8  tagalog-pack-rbowzr-1.0.0.rzl
