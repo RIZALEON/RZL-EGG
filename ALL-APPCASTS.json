@@ -10,7 +10,7 @@
    "build": "-"
   },
   "signed": false,
-  "note": "Social auto-reply egg 1.0.4-8-sar1 published on Decider GO 2026-10-25 (signed ЯCASKET Face ID, Ghost 256/257)",
+  "note": "Social auto-reply egg 1.0.4-8-sar1 published on Decider GO 2026-10-25 (signed \u042fCASKET Face ID, Ghost 256/257)",
   "previousUpdateMethod": "APK on Drive, no feed known",
   "items": [
    {
@@ -25,7 +25,7 @@
     ],
     "sha256": "67f92a5ab32b20e70071a07ba0a642775186cb6696c3d5bdcb4dfe8cfa81ef6d",
     "size": 34133,
-    "title": "Social auto-reply (RDRAGON + Cryptosocial) · Decider GO 2026-10-25 · signed e5833fdfbbfe (ЯCASKET Face ID)",
+    "title": "Social auto-reply (RDRAGON + Cryptosocial) \u00b7 Decider GO 2026-10-25 \u00b7 signed e5833fdfbbfe (\u042fCASKET Face ID)",
     "url": "eggs/social-autoreply-dragonskull-android-1.0.4-8-sar1.rzl",
     "version": "1.0.4-8-sar1",
     "signed": true,
@@ -72,7 +72,7 @@
     ],
     "sha256": "ea5f36dbf87d2377a5b5f78acb9ef0f53651911b9621f3784113d9ad1eefa55e",
     "size": 4287,
-    "title": "shot-sense dragonskull-ios 2.1.9-s2 · SHOT/SSHOT/SEE relay via BOTBRIDGE :4873/shot-sense · signed e5833fdfbbfe (ЯCASKET Face ID) pending Face ID",
+    "title": "shot-sense dragonskull-ios 2.1.9-s2 \u00b7 SHOT/SSHOT/SEE relay via BOTBRIDGE :4873/shot-sense \u00b7 signed e5833fdfbbfe (\u042fCASKET Face ID) pending Face ID",
     "url": "eggs/shot-sense-dragonskull-ios-2.1.9-s2.rzl",
     "version": "2.1.9-s2",
     "ed25519": "iOnSesVkgQcpInYXGLZLxcyakm2L2+KC4myX4oluLFxcNpng89QcKoJ1VmBUqPBw5d5ebAf/Rh5bBAtJBDotAw==",
@@ -92,7 +92,7 @@
     ],
     "sha256": "cc608e158a2bd1fdac9b048a9a06575886e9dba2baae81d63fc24f39bebb850b",
     "size": 34117,
-    "title": "Social auto-reply (RDRAGON + Cryptosocial) · Decider GO 2026-10-25 · signed e5833fdfbbfe (ЯCASKET Face ID)",
+    "title": "Social auto-reply (RDRAGON + Cryptosocial) \u00b7 Decider GO 2026-10-25 \u00b7 signed e5833fdfbbfe (\u042fCASKET Face ID)",
     "url": "eggs/social-autoreply-dragonskull-ios-1.0.4-8-sar1.rzl",
     "version": "1.0.4-8-sar1",
     "signed": true,
@@ -108,7 +108,7 @@
     ],
     "sha256": "77540599ac4fafaf233507dd5e93dd70e3a6959fd13c817dd13fa92f58b2d276",
     "size": 902729694,
-    "title": "RDRAGON iOS 1.0.4 (8) IPA · Social auto-reply bake (RDRAGON replies to every post/comment, offline+online) · name RDRAGON · feed RIZALEON · approve to install",
+    "title": "RDRAGON iOS 1.0.4 (8) IPA \u00b7 Social auto-reply bake (RDRAGON replies to every post/comment, offline+online) \u00b7 name RDRAGON \u00b7 feed RIZALEON \u00b7 approve to install",
     "url": "https://github.com/RIZALEON/RZL-EGG/releases/download/rdragon-ios-1.0.4-8/RDRAGON-1.0.4-8-social-autoreply.ipa",
     "version": "1.0.4.8",
     "ed25519": "m6t3GsXy7vcxVFdUIQJy4bNFpw9tC5A1ze691YsZHe9Vqb7Ngs3ahbPEggLpAWiV3WfnONxEFL4FvL9e29kQDQ==",
@@ -125,7 +125,7 @@
    "https://rizaleon.github.io/RZL-EGG/dragon-skull/ios-web/appcast.json"
   ],
   "updated": "2026-10-25T16:16:00Z",
-  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (ЯCASKET Face ID 2026-10-24) · RDRAGON 1.0.4 (8) IPA signed ed25519 e5833fdfbbfe Ghost 255"
+  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (\u042fCASKET Face ID 2026-10-24) \u00b7 RDRAGON 1.0.4 (8) IPA signed ed25519 e5833fdfbbfe Ghost 255"
  },
  "dragon-skull/linux": {
   "product": "DRAGON SKULL",
@@ -164,7 +164,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -219,7 +219,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -274,7 +274,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -329,7 +329,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -354,7 +354,7 @@
   }
  },
  "rbot/ios": {
-  "product": "ЯBOT",
+  "product": "\u042fBOT",
   "id": "rbot-ios",
   "platform": "ios",
   "bundleId": "io.github.rizaleon.yaaim",
@@ -390,7 +390,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -410,7 +410,7 @@
   }
  },
  "rbot/macos": {
-  "product": "ЯBOT",
+  "product": "\u042fBOT",
   "id": "rbot-macos",
   "platform": "macos",
   "bundleId": "io.github.rizaleon.yaaim",
@@ -446,7 +446,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -466,7 +466,7 @@
   }
  },
  "rbowzr-repair/macos": {
-  "product": "ЯBOWZR Repair",
+  "product": "\u042fBOWZR Repair",
   "id": "rbowzr-repair-macos",
   "platform": "macos",
   "bundleId": "info.rizal.rbowzr.repair-launcher",
@@ -502,7 +502,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -521,7 +521,7 @@
   }
  },
  "rbowzr-test/macos": {
-  "product": "ЯBOWZR TEST",
+  "product": "\u042fBOWZR TEST",
   "id": "rbowzr-test-macos",
   "platform": "macos",
   "bundleId": "info.rizal.rbowzr.native.test",
@@ -557,7 +557,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    },
@@ -575,7 +575,7 @@
     ],
     "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
     "size": 3711,
-    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "title": "RMAGNET rbowzr 2.1.9-m1 \u00b7 magnet-style web3 loader \u00b7 IPFS hash + magnet form together \u00b7 RTOR peer find-and-pull handle \u00b7 UNSIGNED",
     "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
     "version": "2.1.9-m1"
    }
@@ -588,7 +588,7 @@
   "updated": "2026-11-21T18:21:06-07:00"
  },
  "rbowzr/android": {
-  "product": "ЯBOWZR",
+  "product": "\u042fBOWZR",
   "id": "rbowzr-android",
   "platform": "android",
   "bundleId": "local.rizal.yabowzr",
@@ -615,7 +615,7 @@
   }
  },
  "rbowzr/ios": {
-  "product": "ЯBOWZR",
+  "product": "\u042fBOWZR",
   "id": "rbowzr-ios",
   "platform": "ios",
   "bundleId": "info.rizal.rbowzr.native.test",
@@ -642,7 +642,7 @@
     ],
     "sha256": "b39d9b9b5749a9c1bcd72d963d53277a37f8babccfb368e355574a2fc221db64",
     "size": 4264,
-    "title": "shot-sense rbowzr-ios 2.1.9-s2 · SHOT/SSHOT/SEE relay via BOTBRIDGE :4873/shot-sense · signed e5833fdfbbfe (ЯCASKET Face ID) pending Face ID",
+    "title": "shot-sense rbowzr-ios 2.1.9-s2 \u00b7 SHOT/SSHOT/SEE relay via BOTBRIDGE :4873/shot-sense \u00b7 signed e5833fdfbbfe (\u042fCASKET Face ID) pending Face ID",
     "url": "eggs/shot-sense-rbowzr-ios-2.1.9-s2.rzl",
     "version": "2.1.9-s2",
     "ed25519": "UbWXlKvR/ecO4ShHj759/Z73VT6VLas1323M9n8zGMKmDgTNhVj3CZWizjp5OJfYVkmFHgf9BsGhjva2GQ/+Dg==",
@@ -672,7 +672,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    },
@@ -691,7 +691,7 @@
     ],
     "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
     "size": 3711,
-    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "title": "RMAGNET rbowzr 2.1.9-m1 \u00b7 magnet-style web3 loader \u00b7 IPFS hash + magnet form together \u00b7 RTOR peer find-and-pull handle \u00b7 UNSIGNED",
     "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
     "version": "2.1.9-m1"
    }
@@ -702,10 +702,10 @@
    "http://rizals-macbook-neo.local:8341/rbowzr/ios/appcast.json"
   ],
   "updated": "2026-11-21T18:21:06-07:00",
-  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (ЯCASKET Face ID 2026-10-24)"
+  "itemsSigned": "shot-sense 2.1.9-s2 signed ed25519 e5833fdfbbfe (\u042fCASKET Face ID 2026-10-24)"
  },
  "rbowzr/macos": {
-  "product": "ЯBOWZR",
+  "product": "\u042fBOWZR",
   "id": "rbowzr-macos",
   "platform": "macos",
   "bundleId": "info.rizal.rbowzr.native",
@@ -741,7 +741,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    },
@@ -759,7 +759,7 @@
     ],
     "sha256": "634d7710e584d613ba7c30eec6c653b7db4f493a49174c481ab945e6eba4c12b",
     "size": 3711,
-    "title": "RMAGNET rbowzr 2.1.9-m1 · magnet-style web3 loader · IPFS hash + magnet form together · RTOR peer find-and-pull handle · UNSIGNED",
+    "title": "RMAGNET rbowzr 2.1.9-m1 \u00b7 magnet-style web3 loader \u00b7 IPFS hash + magnet form together \u00b7 RTOR peer find-and-pull handle \u00b7 UNSIGNED",
     "url": "eggs/rmagnet-rbowzr-2.1.9-m1.rzl",
     "version": "2.1.9-m1"
    }
@@ -772,7 +772,7 @@
   "updated": "2026-11-21T18:21:06-07:00"
  },
  "rscribe/macos": {
-  "product": "ЯSCRIBE",
+  "product": "\u042fSCRIBE",
   "id": "rscribe-macos",
   "platform": "macos",
   "bundleId": "info.rizal.rscribe.mac",
@@ -808,7 +808,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -863,7 +863,7 @@
     ],
     "sha256": "8bb603b8c53b4d45a527699e0288fa8547a8eabe8972d9e679100842b34b8470",
     "size": 3277,
-    "title": "ThundR HAWK CoreDevice cache + disk watch · STATUS bar hook · UNSIGNED",
+    "title": "ThundR HAWK CoreDevice cache + disk watch \u00b7 STATUS bar hook \u00b7 UNSIGNED",
     "url": "eggs/thundr-hawk-coredevice-2.1.9-hawk.20261024.rzl.zip",
     "version": "2.1.9-hawk.20261024"
    }
@@ -880,5 +880,55 @@
     "eggsPath": "eggs/20261024/"
    }
   }
+ },
+ "renjin/ios": {
+  "product": "RENJIN",
+  "id": "renjin-ios",
+  "platform": "ios",
+  "bundleId": "info.rizalward.renjin.cryptobot",
+  "lineVersion": "0.2",
+  "updated": "2027-01-01T17:50:13Z",
+  "latest": {
+   "version": "0.2.6",
+   "build": 23,
+   "artifact": {
+    "name": "RENJIN-0.2.6-b23-17e.ipa",
+    "size": 8662597,
+    "sha256": "a4814ffdf8174784182929f32b4c71f1a05be69bf8ec02ce81d5b1125da20e02",
+    "url": "https://rizal.pw/renjin/ios/latest/RENJIN-17e.ipa",
+    "versionedUrl": "https://rizal.pw/renjin/ios/0.2.6-b23/RENJIN-0.2.6-b23-17e.ipa",
+    "mirrorUrl": "https://rizal.info/renjin/ios/latest/RENJIN-17e.ipa"
+   },
+   "manifest": {
+    "url": "https://rizal.pw/renjin/ios/latest/manifest.plist",
+    "sha256": "0a18ac37cdbc24e6d9718dba02983c785eaaa32467a2b5af20ff0a0da1ac44c1",
+    "versionedUrl": "https://rizal.pw/renjin/ios/0.2.6-b23/manifest.plist",
+    "mirrorUrl": "https://rizal.info/renjin/ios/latest/manifest.plist",
+    "vercelUrl": "https://api.rizal.pw/api/v1/manifest?format=plist"
+   },
+   "notes": "Build 23: Over-the-air self-updater (RAPPCAST/EGGCAST/Vercel), indigo RTRACER NOW update line with tap-to-install itms-services, 17e internet RMAIL ghost badge via api.rizal.pw, preserving .shell corner/resize behavior and top-right ghost bookend."
+  },
+  "install": {
+   "method": "Over-the-air itms-services manifest (zero Neo/USB required once signed with Ad Hoc/Enterprise distribution profile)",
+   "devices": [
+    "iPhone 17e"
+   ],
+   "itmsServicesUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Frizal.pw%2Frenjin%2Fios%2Flatest%2Fmanifest.plist",
+   "itms-services": "itms-services://?action=download-manifest&url=https%3A%2F%2Frizal.pw%2Frenjin%2Fios%2Flatest%2Fmanifest.plist",
+   "manifestUrl": "https://rizal.pw/renjin/ios/latest/manifest.plist",
+   "installPageUrl": "https://rizal.pw/renjin/ios/latest/",
+   "vercelFeedUrl": "https://api.rizal.pw/api/v1/feed",
+   "eggcastUrl": "https://raw.githubusercontent.com/RIZALEON/RZL-EGG/main/ALL-APPCASTS.json",
+   "rpipePinsUrl": "https://rizal.pw/rtor/rpipe-pins.json"
+  },
+  "verify": {
+   "feedEntry": "appcast.renjin.ios",
+   "sidecar": "/renjin/ios/appcast.json.sig.json",
+   "root": "7c843e232d28",
+   "verifier": "/rtor/rtor-verify.js",
+   "rule": "verify artifact sha256 and RTOR sidecar signature"
+  },
+  "signed": false,
+  "note": "Unsigned until owner types rtor sign item <sha8> on GHOSTKEY device."
  }
 }
